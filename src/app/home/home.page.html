@@ -13,8 +13,12 @@
     </ion-toolbar>
   </ion-header>
 
-  <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
-  </div>
+  <section>
+    @if((isAuthenticated$ | async) === true) {
+      <app-user-profile [user$]="user$"></app-user-profile>
+      <ion-button color="danger" shape="round" size="large" (click)="logout()">Logout</ion-button>
+    } @else {
+      <ion-button color="success" shape="round" size="large" (click)="login()">Login</ion-button>
+    }
+  </section>
 </ion-content>

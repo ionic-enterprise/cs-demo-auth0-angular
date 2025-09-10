@@ -1,0 +1,7 @@
+@if (user$ | async; as user) {
+<ion-avatar>
+  <img [src]="user.picture" />
+</ion-avatar>
+<h3>{{ user.name }}</h3>
+<p>{{ user.email }}</p>
+}
