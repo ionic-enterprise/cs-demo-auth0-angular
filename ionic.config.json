@@ -1,0 +1,7 @@
+{
+  "name": "demo-auth0-angular",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
