@@ -2,8 +2,11 @@ import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
   appId: 'io.ionic.starter',
-  appName: 'demo-auth0-angular',
-  webDir: 'www'
+  appName: 'Auth0 Demo',
+  webDir: 'www',
+  android: {
+    adjustMarginsForEdgeToEdge: 'auto'
+  }
 };
 
 export default config;
