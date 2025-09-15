@@ -2,8 +2,12 @@
 // `ng build` replaces `environment.ts` with `environment.prod.ts`.
 // The list of file replacements can be found in `angular.json`.
 
-export const environment = {
-  production: false
+import { Environment } from './environment.model';
+import { environment as base } from './environment.base';
+
+
+export const environment: Environment = {
+  ...base
 };
 
 /*

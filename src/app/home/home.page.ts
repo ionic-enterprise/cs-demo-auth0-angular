@@ -30,9 +30,6 @@ export class HomePage {
   logout() {
     this.authService
       .logout({
-        logoutParams: {
-          returnTo: Capacitor.isNativePlatform() ? 'io.ionic.starter://callback' : 'http://localhost:8100/home',
-        },
         async openUrl(url: string) {
           return Browser.open({ url, windowName: '_self' });
         }

@@ -1,5 +1,5 @@
 {
-  "name": "demo-auth0-angular",
+  "name": "cs-demo-auth0-angular",
   "integrations": {
     "capacitor": {}
   },
